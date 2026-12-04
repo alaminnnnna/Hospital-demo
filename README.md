@@ -1,6 +1,6 @@
 # Hospital Demo
 
-A clinic website demo by Almoo Studio.
+A Next.js clinic website demo by Almoo Studio.
 
 Live demo: https://muse.ai/s/demo-website-xixa6mqxmxq2stxu/iBcTgTglEHjusRI0Bww8B5XIGa0eiE4Eann073Hs46U
 
@@ -15,22 +15,35 @@ Live demo: https://muse.ai/s/demo-website-xixa6mqxmxq2stxu/iBcTgTglEHjusRI0Bww8B
 
 The booking form is a demo. It prepares a request summary in the browser and does not send patient data anywhere.
 
-## Run it
-
-Open `index.html` in a browser.
-
-For a local server:
+## Run locally
 
 ```bash
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then visit `http://localhost:8000`.
+Open `http://localhost:3000`.
 
-## Files
+## Build
 
-- `index.html` — the complete demo page with its assets inlined
-- `README.md` — this file
+```bash
+npm run build
+```
+
+## Deploy on Vercel
+
+Import this repository in Vercel and deploy with the default Next.js settings. No environment variables are needed.
+
+## Project files
+
+- `app/page.tsx` — landing page
+- `app/treatments/`, `app/visit/`, `app/doctor/`, `app/book/`, `app/about/` — route pages
+- `app/components/Booking.tsx` — booking request builder
+- `app/theme.tsx` — colour themes and tap feedback
+- `app/data.ts` — treatments, times, questions, and demo photograph URLs
+- `app/globals.css` — site styling and theme colours
+
+Demo photographs load from their source URLs in `app/data.ts`. Replace them with the clinic's own photographs before a real launch.
 
 ## About Almoo Studio
 
