@@ -1,19 +1,16 @@
 # Hospital Demo
 
-A Next.js clinic website demo by Almoo Studio.
+The Almoo Studio dental clinic demo website, in a Next.js project ready for Vercel.
 
 Live demo: https://muse.ai/s/demo-website-xixa6mqxmxq2stxu/iBcTgTglEHjusRI0Bww8B5XIGa0eiE4Eann073Hs46U
 
 ## What is inside
 
-- A long landing page for a dental practice
-- Separate pages for treatments, visit details, the dentist, About, and booking
-- A booking request builder with treatment, day, time, and contact details
-- A theme picker with light, dark, glass, and colour options
+- The exact demo website: landing page, treatments, visit details, dentist page, booking, and About page
+- A colour picker on entry with 13 themes, including black, white, and liquid glass
 - A phone layout with a floating tab bar
 - Small tap feedback on supported devices
-
-The booking form is a demo. It prepares a request summary in the browser and does not send patient data anywhere.
+- A booking request builder that prepares a summary in the browser and sends nothing
 
 ## Run locally
 
@@ -36,14 +33,9 @@ Import this repository in Vercel and deploy with the default Next.js settings. N
 
 ## Project files
 
-- `app/page.tsx` — landing page
-- `app/treatments/`, `app/visit/`, `app/doctor/`, `app/book/`, `app/about/` — route pages
-- `app/components/Booking.tsx` — booking request builder
-- `app/theme.tsx` — colour themes and tap feedback
-- `app/data.ts` — treatments, times, questions, and demo photograph URLs
-- `app/globals.css` — site styling and theme colours
-
-Demo photographs load from their source URLs in `app/data.ts`. Replace them with the clinic's own photographs before a real launch.
+- `public/demo.html` — the demo website
+- `next.config.ts` — serves the demo website at the site root and section paths
+- `app/layout.tsx`, `app/page.tsx` — the Next.js shell
 
 ## About Almoo Studio
 
