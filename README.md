@@ -1,36 +1,40 @@
 # Hospital Demo
 
-A clinic website demo by Almoo Studio.
+A Next.js clinic website demo by Almoo Studio.
 
 Live demo: https://muse.ai/s/demo-website-xixa6mqxmxq2stxu/iBcTgTglEHjusRI0Bww8B5XIGa0eiE4Eann073Hs46U
 
 ## What is inside
 
-- A long landing page for a dental practice
-- Separate pages for treatments, visit details, the dentist, About, and booking
-- A booking request builder with treatment, day, time, and contact details
-- A theme picker with light, dark, glass, and colour options
-- A phone layout with a floating tab bar
-- Small tap feedback on supported devices
+- A dental practice landing page with treatment choices and visit times
+- A booking request sheet that prepares a summary in the browser
+- Treatment rows with plain descriptions and visit lengths
+- A room section with reception context and arrival steps
+- Visit details for address, hours, and booking flow
 
-The booking form is a demo. It prepares a request summary in the browser and does not send patient data anywhere.
+The form is a demo. It does not send patient data anywhere.
 
-## Run it
-
-Open `index.html` in a browser.
-
-For a local server:
+## Run locally
 
 ```bash
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then visit `http://localhost:8000`.
+Open `http://localhost:3000`.
 
-## Files
+## Build
 
-- `index.html` — the complete demo page with its assets inlined
-- `README.md` — this file
+```bash
+npm run build
+```
+
+## Project files
+
+- `app/page.tsx` — page content and booking interaction
+- `app/globals.css` — page styling
+- `app/tokens.css` and `app/base.css` — design tokens and base styles
+- Remote demo photographs are loaded from their source URLs in `app/page.tsx`
 
 ## About Almoo Studio
 
